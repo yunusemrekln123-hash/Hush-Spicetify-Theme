@@ -1,0 +1,9 @@
+{
+  "name": "Hush",
+  "description": "Dark purple and dusty pink Hush theme",
+  "preview": "8e6ac1a1-24ff-4f6a-969c-7c5f2ab99c11.jpg",
+  "readme": "README.md",
+  "usercss": "user.css",
+  "schemes": "color.ini",
+  "tags": ["dark", "purple", "pink"]
+}
