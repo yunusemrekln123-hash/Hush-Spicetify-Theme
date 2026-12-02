@@ -1,0 +1,14 @@
+:root {
+  --hush-background: url("https://raw.githubusercontent.com/yunusemrekln123-hash/Hush-Spicetify-Theme/refs/heads/main/8e6ac1a1-24ff-4f6a-969c-7c5f2ab99c11.jpg");
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-image: var(--hush-background);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  z-index: -1;
+}
